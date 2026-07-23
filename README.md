@@ -41,8 +41,8 @@ Site Portifolio/
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/portfolio-eduardo-silva.git
-cd portfolio-eduardo-silva
+git clone https://github.com/antigravityapp20-bot/Site-Portif-lio-Eduardo-Silva.git
+cd Site-Portif-lio-Eduardo-Silva
 ```
 
 2. Abra o arquivo `index.html` em seu navegador, ou use um servidor local:
@@ -65,7 +65,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/seu-usuario/portfolio-eduardo-silva.git
+git remote add origin https://github.com/antigravityapp20-bot/Site-Portif-lio-Eduardo-Silva.git
 git push -u origin main
 ```
 
